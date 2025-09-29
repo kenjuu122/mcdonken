@@ -1,0 +1,253 @@
+[gd_scene load_steps=5 format=3 uid="uid://xitarpv0j1nv"]
+
+[ext_resource type="Script" uid="uid://d0nemntqqfx48" path="res://Scripts/main.gd" id="1_idj7w"]
+[ext_resource type="Texture2D" uid="uid://bg00r1uv45rhr" path="res://Assets/OIP copy.png" id="1_r150o"]
+[ext_resource type="Texture2D" uid="uid://weu81gk2gf3u" path="res://Assets/Board.PNG" id="2_kln2b"]
+[ext_resource type="PackedScene" uid="uid://bngfnfkurm4xf" path="res://Scenes/dice.tscn" id="4_rgh2o"]
+
+[node name="Main" type="Node2D" node_paths=PackedStringArray("movement")]
+script = ExtResource("1_idj7w")
+movement = [NodePath("Start"), NodePath("pointer1"), NodePath("pointer2"), NodePath("pointer3"), NodePath("pointer4"), NodePath("pointer5"), NodePath("pointer6"), NodePath("pointer7"), NodePath("pointer8"), NodePath("pointer9"), NodePath("pointer10"), NodePath("pointer11"), NodePath("pointer12"), NodePath("pointer13"), NodePath("pointer14"), NodePath("pointer15"), NodePath("pointer16"), NodePath("pointer17"), NodePath("pointer18"), NodePath("pointer19"), NodePath("pointer20"), NodePath("pointer21"), NodePath("pointer22"), NodePath("pointer23"), NodePath("pointer24"), NodePath("pointer25"), NodePath("pointer26"), NodePath("pointer27"), NodePath("pointer28"), NodePath("pointer29"), NodePath("pointer30"), NodePath("pointer31"), NodePath("pointer32"), NodePath("pointer33"), NodePath("pointer34"), NodePath("pointer35"), NodePath("pointer36"), NodePath("pointer37"), NodePath("pointer38"), NodePath("pointer39"), NodePath("pointer40"), NodePath("pointer41"), NodePath("pointer42"), NodePath("pointer43"), NodePath("pointer44"), NodePath("pointer45"), NodePath("pointer46"), NodePath("pointer47"), NodePath("pointer48"), NodePath("pointer49"), NodePath("pointer50")]
+
+[node name="Board" type="Sprite2D" parent="."]
+position = Vector2(546.99994, 284)
+scale = Vector2(2.4352448, 0.959107)
+texture = ExtResource("2_kln2b")
+
+[node name="Player" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(111, 492.99997)
+scale = Vector2(0.4311548, 0.3126886)
+texture = ExtResource("1_r150o")
+
+[node name="Start" type="Marker2D" parent="."]
+position = Vector2(213, 491)
+gizmo_extents = 46.7
+
+[node name="pointer1" type="Marker2D" parent="."]
+position = Vector2(213, 491)
+gizmo_extents = 46.7
+
+[node name="pointer2" type="Marker2D" parent="."]
+position = Vector2(295, 492)
+gizmo_extents = 46.7
+
+[node name="pointer3" type="Marker2D" parent="."]
+position = Vector2(391, 492)
+gizmo_extents = 46.7
+
+[node name="pointer4" type="Marker2D" parent="."]
+position = Vector2(488, 492)
+gizmo_extents = 46.7
+
+[node name="pointer5" type="Marker2D" parent="."]
+position = Vector2(591, 492)
+gizmo_extents = 46.7
+
+[node name="pointer6" type="Marker2D" parent="."]
+position = Vector2(678, 492)
+gizmo_extents = 46.7
+
+[node name="pointer7" type="Marker2D" parent="."]
+position = Vector2(777, 493)
+gizmo_extents = 46.7
+
+[node name="pointer8" type="Marker2D" parent="."]
+position = Vector2(873, 493)
+gizmo_extents = 46.7
+
+[node name="pointer9" type="Marker2D" parent="."]
+position = Vector2(967, 494)
+gizmo_extents = 46.7
+
+[node name="pointer10" type="Marker2D" parent="."]
+position = Vector2(967, 455)
+gizmo_extents = 46.7
+
+[node name="pointer11" type="Marker2D" parent="."]
+position = Vector2(967, 414)
+gizmo_extents = 46.7
+
+[node name="pointer12" type="Marker2D" parent="."]
+position = Vector2(867, 415)
+gizmo_extents = 46.7
+
+[node name="pointer13" type="Marker2D" parent="."]
+position = Vector2(774, 416)
+gizmo_extents = 46.7
+
+[node name="pointer14" type="Marker2D" parent="."]
+position = Vector2(676, 415)
+gizmo_extents = 46.7
+
+[node name="pointer15" type="Marker2D" parent="."]
+position = Vector2(581, 414)
+gizmo_extents = 46.7
+
+[node name="pointer16" type="Marker2D" parent="."]
+position = Vector2(488, 414)
+gizmo_extents = 46.7
+
+[node name="pointer17" type="Marker2D" parent="."]
+position = Vector2(391, 413)
+gizmo_extents = 46.7
+
+[node name="pointer18" type="Marker2D" parent="."]
+position = Vector2(294, 413)
+gizmo_extents = 46.7
+
+[node name="pointer19" type="Marker2D" parent="."]
+position = Vector2(204, 413)
+gizmo_extents = 46.7
+
+[node name="pointer20" type="Marker2D" parent="."]
+position = Vector2(204, 375)
+gizmo_extents = 46.7
+
+[node name="pointer21" type="Marker2D" parent="."]
+position = Vector2(204, 335)
+gizmo_extents = 46.7
+
+[node name="pointer22" type="Marker2D" parent="."]
+position = Vector2(295, 335)
+gizmo_extents = 46.7
+
+[node name="pointer23" type="Marker2D" parent="."]
+position = Vector2(392, 337)
+gizmo_extents = 46.7
+
+[node name="pointer24" type="Marker2D" parent="."]
+position = Vector2(488, 337)
+gizmo_extents = 46.7
+
+[node name="pointer25" type="Marker2D" parent="."]
+position = Vector2(582, 339)
+gizmo_extents = 46.7
+
+[node name="pointer26" type="Marker2D" parent="."]
+position = Vector2(680, 339)
+gizmo_extents = 46.7
+
+[node name="pointer27" type="Marker2D" parent="."]
+position = Vector2(777, 339)
+gizmo_extents = 46.7
+
+[node name="pointer28" type="Marker2D" parent="."]
+position = Vector2(869, 339)
+gizmo_extents = 46.7
+
+[node name="pointer29" type="Marker2D" parent="."]
+position = Vector2(968, 339)
+gizmo_extents = 46.7
+
+[node name="pointer30" type="Marker2D" parent="."]
+position = Vector2(967, 301)
+gizmo_extents = 46.7
+
+[node name="pointer31" type="Marker2D" parent="."]
+position = Vector2(968, 267)
+gizmo_extents = 46.7
+
+[node name="pointer32" type="Marker2D" parent="."]
+position = Vector2(872, 269)
+gizmo_extents = 46.7
+
+[node name="pointer33" type="Marker2D" parent="."]
+position = Vector2(777, 268)
+gizmo_extents = 46.7
+
+[node name="pointer34" type="Marker2D" parent="."]
+position = Vector2(681, 268)
+gizmo_extents = 46.7
+
+[node name="pointer35" type="Marker2D" parent="."]
+position = Vector2(582, 269)
+gizmo_extents = 46.7
+
+[node name="pointer36" type="Marker2D" parent="."]
+position = Vector2(490, 269)
+gizmo_extents = 46.7
+
+[node name="pointer37" type="Marker2D" parent="."]
+position = Vector2(393, 269)
+gizmo_extents = 46.7
+
+[node name="pointer38" type="Marker2D" parent="."]
+position = Vector2(294, 269)
+gizmo_extents = 46.7
+
+[node name="pointer39" type="Marker2D" parent="."]
+position = Vector2(197, 268)
+gizmo_extents = 46.7
+
+[node name="pointer40" type="Marker2D" parent="."]
+position = Vector2(198, 227)
+gizmo_extents = 46.7
+
+[node name="pointer41" type="Marker2D" parent="."]
+position = Vector2(198, 187)
+gizmo_extents = 46.7
+
+[node name="pointer42" type="Marker2D" parent="."]
+position = Vector2(299, 187)
+gizmo_extents = 46.7
+
+[node name="pointer43" type="Marker2D" parent="."]
+position = Vector2(391, 186)
+gizmo_extents = 46.7
+
+[node name="pointer44" type="Marker2D" parent="."]
+position = Vector2(490, 186)
+gizmo_extents = 46.7
+
+[node name="pointer45" type="Marker2D" parent="."]
+position = Vector2(583, 186)
+gizmo_extents = 46.7
+
+[node name="pointer46" type="Marker2D" parent="."]
+position = Vector2(682, 186)
+gizmo_extents = 46.7
+
+[node name="pointer47" type="Marker2D" parent="."]
+position = Vector2(777, 186)
+gizmo_extents = 46.7
+
+[node name="pointer48" type="Marker2D" parent="."]
+position = Vector2(872, 187)
+gizmo_extents = 46.7
+
+[node name="pointer49" type="Marker2D" parent="."]
+position = Vector2(966, 188)
+gizmo_extents = 46.7
+
+[node name="pointer50" type="Marker2D" parent="."]
+position = Vector2(968, 155)
+gizmo_extents = 46.7
+
+[node name="Dice" parent="." instance=ExtResource("4_rgh2o")]
+position = Vector2(898, 56)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Panel" type="Panel" parent="CanvasLayer"]
+visible = false
+offset_left = 394.0
+offset_top = 193.0
+offset_right = 434.0
+offset_bottom = 233.0
+scale = Vector2(9.984187, 5.9185786)
+
+[node name="Label" type="Label" parent="CanvasLayer/Panel"]
+visible = false
+layout_mode = 0
+offset_left = 6.510292
+offset_top = 7.603176
+offset_right = 279.51028
+offset_bottom = 110.60318
+scale = Vector2(1, 0.9910554)
+theme_override_colors/font_color = Color(0.0253638, 0.0253638, 0.025363795, 1)
+theme_override_colors/font_outline_color = Color(0.973535, 0.9735351, 0.973535, 1)
+theme_override_font_sizes/font_size = 75
+text = "Victory!"
+
+[connection signal="dice_has_rolled" from="Dice" to="." method="_on_dice_dice_has_rolled"]
